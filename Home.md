@@ -1,1 +1,1 @@
-[Config_Feilds](https://github.com/Leeps-Lab/Motivated_Beliefs/wiki/Config-Feilds)
+[Config_Feilds](https://github.com/Leeps-Lab/Motivated_Beliefs/wiki/Config-Fields)
