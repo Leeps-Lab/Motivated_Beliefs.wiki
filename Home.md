@@ -1,1 +1,1 @@
-Welcome to the Motivated_Beliefs wiki!
+[Config_Feilds](https://github.com/Leeps-Lab/Motivated_Beliefs/wiki/Config_Feilds)
