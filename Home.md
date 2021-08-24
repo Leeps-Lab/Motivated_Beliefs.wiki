@@ -1,4 +1,4 @@
-# [Instillation](https://github.com/Leeps-Lab/Motivated_Beliefs/wiki/Instillation)
+# [installation](https://github.com/Leeps-Lab/Motivated_Beliefs/wiki/installation)
 
 # [Models API](https://github.com/Leeps-Lab/Motivated_Beliefs/wiki/Models-API)
 
