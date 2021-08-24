@@ -1,5 +1,3 @@
-#Group
-
 #Player
 
 ## Variables 
@@ -11,9 +9,13 @@
 ###     profit 
 > Players profit
 ###     contingent_trading_profit_G = models.IntegerField()
+> profit if the state is good 
 ###     contingent_trading_profit_B = models.IntegerField()
+> profit if the state is bad
 ###     contingent_total_payoff_G = models.IntegerField()
+> Payoff if the state is good
 ###     contingent_total_payoff_B = models.IntegerField()
+> Payoff if the state is bad 
 ###     total_payoff 
 > total payoff for player
 ###     payment_signal1 = models.IntegerField()
@@ -67,9 +69,6 @@
 
 ## Methods 
 
-### BU_low
-### BU_hi
-### BU_env_b
 ### set_profit
 > set the profit for each player after trading
 ### get_profit
