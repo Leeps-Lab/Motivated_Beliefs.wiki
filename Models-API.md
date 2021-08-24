@@ -37,8 +37,6 @@
 > Question 1 for pre survey with signal as Integer
 ###     Question_1_post_int
 > Question 1 for post survey as Integer 
-###     total_black_low = models.IntegerField()
-###     total_black_high = models.IntegerField()
 ###     Question_1_payoff_pre_ns = models.IntegerField(initial=0)
 > Payoff from Question 1 for pre survey without signal 
 ###     Question_2_payoff_pre_ns = models.IntegerField(initial=0)
@@ -59,13 +57,14 @@
 > Payoff from Question 3 for post survey
 ###     survey_avg_pay
 > average survey payoff for player 
-###     asset_value = models.IntegerField()
-###     payoff_from_trading = models.IntegerField()
-###     shares = models.IntegerField()
-###     average_payoff = models.IntegerField()
-###     hi = models.IntegerField()
-###     color = models.IntegerField()
-###     pair = models.IntegerField()
+###     asset_value 
+> total value of assets owned 
+###     payoff_from_trading
+> the payoff from trading
+###     shares 
+> number of shares owned 
+###     hi 
+> indicates the color a player will get 
 
 ## Methods 
 
