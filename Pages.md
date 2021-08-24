@@ -1,0 +1,9 @@
+## grouping
+## Wait_for_trading
+## Pre_Trading_Survey_1
+## Pre_Trading_Survey_2
+## Market
+## Post_Trading_Survey
+## Results_trading
+## Results_total
+## Results_sum
